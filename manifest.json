@@ -1,0 +1,79 @@
+{
+ "name": "I Love Maker",
+ "short_name": "I Love Maker",
+ "description": "Convert, compress, merge, edit and open PDF, Word, Excel, PPT and image files",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#0b0d1e",
+ "theme_color": "#4B4BFF",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ],
+ "share_target": {
+  "action": "./share",
+  "method": "POST",
+  "enctype": "multipart/form-data",
+  "params": {
+   "files": [
+    {
+     "name": "file",
+     "accept": [
+      "application/pdf",
+      "image/*",
+      "text/csv",
+      "application/vnd.ms-excel",
+      "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      ".pdf",
+      ".csv",
+      ".xlsx",
+      ".docx",
+      ".pptx"
+     ]
+    }
+   ]
+  }
+ },
+ "file_handlers": [
+  {
+   "action": "./",
+   "accept": {
+    "application/pdf": [
+     ".pdf"
+    ],
+    "image/png": [
+     ".png"
+    ],
+    "image/jpeg": [
+     ".jpg",
+     ".jpeg"
+    ],
+    "text/csv": [
+     ".csv"
+    ],
+    "application/vnd.openxmlformats-officedocument.wordprocessingml.document": [
+     ".docx"
+    ],
+    "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet": [
+     ".xlsx"
+    ],
+    "application/vnd.openxmlformats-officedocument.presentationml.presentation": [
+     ".pptx"
+    ]
+   }
+  }
+ ]
+}
